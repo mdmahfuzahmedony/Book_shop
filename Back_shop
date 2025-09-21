@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "publisher": "No Starch Press",
+    "published_year": 2018,
+    "pages": 472,
+    "category": "Programming, JavaScript",
+    "image": "https://eloquentjavascript.net/img/cover.jpg"
+  },
+  {
+    "id": 2,
+    "title": "You Don’t Know JS Yet: Get Started",
+    "author": "Kyle Simpson",
+    "publisher": "Independently published",
+    "published_year": 2020,
+    "pages": 143,
+    "category": "Programming, JavaScript",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/71e7wD7yR-L.jpg"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript: The Good Parts",
+    "author": "Douglas Crockford",
+    "publisher": "O'Reilly Media",
+    "published_year": 2008,
+    "pages": 176,
+    "category": "Programming, JavaScript",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/81kqrwS1nNL.jpg"
+  },
+  {
+    "id": 4,
+    "title": "JavaScript: The Definitive Guide",
+    "author": "David Flanagan",
+    "publisher": "O'Reilly Media",
+    "published_year": 2020,
+    "pages": 706,
+    "category": "Programming, JavaScript",
+    "image": "https://m.media-amazon.com/images/I/91hQv1j7wVL.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Learn JavaScript VISUALLY",
+    "author": "Ivelin Demirov",
+    "publisher": "Ivelin Demirov",
+    "published_year": 2014,
+    "pages": 254,
+    "category": "Programming, JavaScript",
+    "image": "https://m.media-amazon.com/images/I/81kqrwS1nNL._SL1500_.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Secrets of the JavaScript Ninja",
+    "author": "John Resig, Bear Bibeault, Josip Maras",
+    "publisher": "Manning Publications",
+    "published_year": 2016,
+    "pages": 372,
+    "category": "Programming, JavaScript",
+    "image": "https://m.media-amazon.com/images/I/81gTWn2FxpL.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Effective JavaScript: 68 Specific Ways to Harness the Power of JavaScript",
+    "author": "David Herman",
+    "publisher": "Addison-Wesley",
+    "published_year": 2012,
+    "pages": 240,
+    "category": "Programming, JavaScript",
+    "image": "https://m.media-amazon.com/images/I/71b4wVf5s4L.jpg"
+  },
+  {
+    "id": 8,
+    "title": "JavaScript Patterns",
+    "author": "Stoyan Stefanov",
+    "publisher": "O'Reilly Media",
+    "published_year": 2010,
+    "pages": 240,
+    "category": "Programming, JavaScript",
+    "image": "https://m.media-amazon.com/images/I/81U2q-dLHzL.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Programming JavaScript Applications",
+    "author": "Eric Elliott",
+    "publisher": "O'Reilly Media",
+    "published_year": 2014,
+    "pages": 254,
+    "category": "Programming, JavaScript",
+    "image": "https://m.media-amazon.com/images/I/71hL0zRrW0L.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Speaking JavaScript",
+    "author": "Axel Rauschmayer",
+    "publisher": "O'Reilly Media",
+    "published_year": 2014,
+    "pages": 460,
+    "category": "Programming, JavaScript",
+    "image": "https://m.media-amazon.com/images/I/71ZLnb4xNCL.jpg"
+  }
+]
